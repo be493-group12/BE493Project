@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The same palette as ui/theme/Theme.kt. Only the app frame and launcher icon use these;
+         every Vela screen takes its colours from Theme.kt. -->
+    <color name="vela_background">#F3F5F3</color>
+    <color name="vela_surface">#F8F9F7</color>
+    <color name="vela_teal">#2F5250</color>
+    <color name="vela_teal_dark">#16302F</color>
+    <color name="vela_terracotta">#CF7A62</color>
+    <color name="vela_terracotta_dark">#B8644D</color>
+</resources>

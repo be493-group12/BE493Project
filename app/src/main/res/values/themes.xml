@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+        Vela's own screens are drawn with Jetpack Compose and take their look from
+        ui/theme/Theme.kt. This XML theme only styles the window around them and the
+        SonoStar SDK's own screen and dialogs, which are ordinary Android views. The parent is a
+        Material Components theme because that is what SDK view code most commonly expects.
+        If the SDK's buttons look different from the vendor demo, copy the "parent" of the
+        demo's theme (its res/values/themes.xml) here.
+    -->
+    <style name="Theme.Vela" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/vela_teal</item>
+        <item name="colorPrimaryVariant">@color/vela_teal_dark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/vela_terracotta</item>
+        <item name="colorSecondaryVariant">@color/vela_terracotta_dark</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="android:windowBackground">@color/vela_background</item>
+        <item name="android:statusBarColor">@color/vela_background</item>
+        <item name="android:navigationBarColor">@color/vela_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
+</resources>
